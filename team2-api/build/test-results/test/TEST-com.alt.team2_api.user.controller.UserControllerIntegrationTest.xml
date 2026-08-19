@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.alt.team2_api.user.controller.UserControllerIntegrationTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-08-19T08:02:23.588Z" hostname="dgesw61ui-MacBookPro.local" time="0.451">
+  <properties/>
+  <testcase name="updateMeChangesEmailAndHashesPassword()" classname="com.alt.team2_api.user.controller.UserControllerIntegrationTest" time="0.287"/>
+  <testcase name="getMeWithoutTokenReturnsUnauthorized()" classname="com.alt.team2_api.user.controller.UserControllerIntegrationTest" time="0.012"/>
+  <testcase name="deleteMeDeletesAuthenticatedUser()" classname="com.alt.team2_api.user.controller.UserControllerIntegrationTest" time="0.078"/>
+  <testcase name="getMeReturnsAuthenticatedUser()" classname="com.alt.team2_api.user.controller.UserControllerIntegrationTest" time="0.065"/>
+  <system-out><![CDATA[2026-08-19T17:02:23.589+09:00  INFO 93157 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.alt.team2_api.user.controller.UserControllerIntegrationTest]: UserControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-08-19T17:02:23.593+09:00  INFO 93157 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.alt.team2_api.Team2ApiApplication for test class com.alt.team2_api.user.controller.UserControllerIntegrationTest
+2026-08-19T17:02:23.593+09:00  INFO 93157 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.alt.team2_api.user.controller.UserControllerIntegrationTest]: UserControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-08-19T17:02:23.594+09:00  INFO 93157 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.alt.team2_api.Team2ApiApplication for test class com.alt.team2_api.user.controller.UserControllerIntegrationTest
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

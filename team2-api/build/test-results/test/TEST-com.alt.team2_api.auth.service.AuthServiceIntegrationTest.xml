@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.alt.team2_api.auth.service.AuthServiceIntegrationTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-08-19T08:02:23.263Z" hostname="dgesw61ui-MacBookPro.local" time="0.324">
+  <properties/>
+  <testcase name="loginWithWrongPasswordReturnsUnauthorized()" classname="com.alt.team2_api.auth.service.AuthServiceIntegrationTest" time="0.129"/>
+  <testcase name="signupHashesPasswordAndLoginReturnsAccessToken()" classname="com.alt.team2_api.auth.service.AuthServiceIntegrationTest" time="0.188"/>
+  <system-out><![CDATA[2026-08-19T17:02:23.264+09:00  INFO 93157 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.alt.team2_api.auth.service.AuthServiceIntegrationTest]: AuthServiceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-08-19T17:02:23.267+09:00  INFO 93157 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.alt.team2_api.Team2ApiApplication for test class com.alt.team2_api.auth.service.AuthServiceIntegrationTest
+2026-08-19T17:02:23.268+09:00  INFO 93157 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.alt.team2_api.auth.service.AuthServiceIntegrationTest]: AuthServiceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-08-19T17:02:23.268+09:00  INFO 93157 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.alt.team2_api.Team2ApiApplication for test class com.alt.team2_api.auth.service.AuthServiceIntegrationTest
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
