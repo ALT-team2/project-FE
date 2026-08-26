@@ -21,7 +21,7 @@ async function allPost() {
         data.content.forEach(post => {
             const li = document.createElement('li');
 
-            li.innerHTML = `<a href="./details.html?id=${post.id}"><b>${post.title}</b><p>${post.content.slice(0,25)}</p><span>${post.authorEmail}</span><p>${createdAt}</p></a>`;
+            li.innerHTML = `<a class="post-link" href="./details.html?id=${post.id}"><p>${post.title}${post.content.slice(0,25)}<span>${post.authorEmail}${createdAt}</p></a>`;
             all_list.append(li);
         });
         
